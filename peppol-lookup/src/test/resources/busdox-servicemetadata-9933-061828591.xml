@@ -90,27 +90,27 @@ HroUZrAtS4p5+oHrBpjTJCNuZ5TtKYJBDQK5NEMY706k16o3lvyQsLEFHQ6qb1o8&#13;
 IJTAFR/dndYpLKMIt9gWvklNCpk5A8eHSA8EHWUQxj75M6vu4Go/ErU73zsKsVGG&#13;
 izW78pUQ383cVAA2bZFM7W4Uc4GCtQhVJfbvK9SIn1vdDDahKjBfIyP32iltyxAf&#13;
 Ahf0LVLkb1SP0GHwvzMv3dgzNR+c4Tmqr54T2Mz8mipf5KX7Z/lxQIStsdgYAGPV&#13;
-iHQAZ0M=</ns3:Certificate><ns3:ServiceDescription>225550524320504550504F4C20415022</ns3:ServiceDescription><ns3:TechnicalContactUrl>smp.url</ns3:TechnicalContactUrl></ns3:Endpoint></ns3:ServiceEndpointList></ns3:Process></ns3:ProcessList></ns3:ServiceInformation></ns3:ServiceMetadata><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>UwrTS7GeqXtIEKEmeIf9ISZ++YU=</DigestValue></Reference></SignedInfo><SignatureValue>WaHL6dBbF1gmxiWTZixdVXDGYa0spg45JwKvQyUc7BfS4yCLdX3oq9O7OJiXvJ5LtpSshFplr6as
-fe0CwUCH3WWQBSpEVe/jKZVRtMXP6gHyFvN2CdodxY4HFbbIA5+Jp1lUL00IIAufn+WfGiGgMBh8
-n0HFrQTT6QcjH7CKcRCsaDUSX37+qY76I+SxoN3sk8OX+FlUkSJoeH20MutI1KVySIAoJSrH34Dd
-bHvz6cHWGZn4gUJgLn/Wu7PZ0FlvKemk59U2AukbNgs3D863Sa5/D7BdaSy3t8LWMi/AfBJd7C03
-el4oKUmNNZwvsYF4WtKa1cLz0QGEskRNq7pYFA==</SignatureValue><KeyInfo><X509Data><X509SubjectName>O=University of Piraeus Research Center,CN=SMP_2000000088,C=GR</X509SubjectName><X509Certificate>MIIEbDCCA1SgAwIBAgIQWSAHBKZPFu1Ohf3EPNwk8DANBgkqhkiG9w0BAQsFADBlMQswCQYDVQQG
-EwJESzEnMCUGA1UEChMeTkFUSU9OQUwgSVQgQU5EIFRFTEVDT00gQUdFTkNZMS0wKwYDVQQDEyRQ
-RVBQT0wgU0VSVklDRSBNRVRBREFUQSBQVUJMSVNIRVIgQ0EwHhcNMTQxMTE4MDAwMDAwWhcNMTYx
-MTE3MjM1OTU5WjBWMQswCQYDVQQGEwJHUjEXMBUGA1UEAwwOU01QXzIwMDAwMDAwODgxLjAsBgNV
-BAoMJVVuaXZlcnNpdHkgb2YgUGlyYWV1cyBSZXNlYXJjaCBDZW50ZXIwggEiMA0GCSqGSIb3DQEB
-AQUAA4IBDwAwggEKAoIBAQDbPUa2nhWLYMpFcV3Ovpr+QwdAeVMl2Wqd5YKMLUBcDPhdmE77X1Sh
-x+ebJMmLs9KwLVytMoRepyozBpjjCs5VWgSli04xqEQV0QR4CiKF6zSpjbio0dHDdlHppJ8cNyEN
-j4kh28DqbuQu90fn3PkTsQCQkP/yBwYsXe/O2xQVv9iFmC12aH4ABCOTqmzb1v/ZhDY1cCc5Khxg
-DDuSZdSeX9OtSzLfNxCqvJFhoJ1REaZ3INLILkKV19/wvewEARoIOKUvx2GNkspTZ01Dk3fVTW7H
-O1t44TLI3jSZ5id7BbHyX/PTWwwlBdReY2VMnCYQmm1DVJD0miKJhDJAaPXlAgMBAAGjggElMIIB
-ITAJBgNVHRMEAjAAMAsGA1UdDwQEAwIDuDB5BgNVHR8EcjBwMG6gbKBqhmhodHRwOi8vb25zaXRl
-Y3JsLnZlcmlzaWduLmNvbS9EaWdpdGFsaXNlcmluZ3NzdHlyZWxzZW5PcGVuUEVQUE9MU0VSVklD
-RU1FVEFEQVRBUFVCTElTSEVSQ0EvTGF0ZXN0Q1JMLmNybDAfBgNVHSMEGDAWgBR5y7W0EOuUtfV6
-wKwuVaHbijffFDAdBgNVHQ4EFgQU1LfhkGEIfsJqkcTh/6bhnNw6kvkwNwYIKwYBBQUHAQEEKzAp
-MCcGCCsGAQUFBzABhhtodHRwOi8vcGtpLW9jc3Auc3ltYXV0aC5jb20wEwYDVR0lBAwwCgYIKwYB
-BQUHAwIwDQYJKoZIhvcNAQELBQADggEBANgLgiORNTPO3ZXQJ+UR8a8BlaKpcaDkEqcuOzlmoBVU
-NeniJyq+LGQkh2sEEuBll7+pIYEAKeWAaga4FhreIj3nPF8/uCYVrEMgADxOcXQsIVXtp8qXzzgX
-k5Bl9KaVGmdbsdpWRU617lZvIuN3CYOJRr/P5mDRjFW27AVtfOz6XJbYO6ZHsHxgAfPXkx1CeVTm
-KI7Ub5BIKMbsX0NZ1SXUj21LfFkVrCAF28zRq8HIxAzYhTkKbdneQohrJUGEsIfoL/E2873HVWRJ
-bwQKa6Oa1MuvdVIzFQTMxuc9QmD59/djwXACUgphikJUdE8rRBAuNhfv1UGI14xramDWlWo=</X509Certificate></X509Data></KeyInfo></Signature></ns3:SignedServiceMetadata>
+iHQAZ0M=</ns3:Certificate><ns3:ServiceDescription>225550524320504550504F4C20415022</ns3:ServiceDescription><ns3:TechnicalContactUrl>smp.url</ns3:TechnicalContactUrl></ns3:Endpoint></ns3:ServiceEndpointList></ns3:Process></ns3:ProcessList></ns3:ServiceInformation></ns3:ServiceMetadata><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>OkClQ6iAUGHEaq7vZsEWkMZ+FRRU6VBD1qYCSGEnllQ=</DigestValue></Reference></SignedInfo><SignatureValue>VjAgG7YIhk9wslLBEv1Io7qLFPSas3N4JGAk8S+JSeJc5IjknR1BoPEzC/5EUvoKvsfRiKIgxVNQ&#13;
+H2HZe2H2IdWa3mXEm24Lex8SKG0jeTdnB0JELuUZpUXwxSaxwqGQZFz5hb2PJkv1y+XG5YoMvToi&#13;
+ctLMSM9RMCiFfGQdTXV0+5I+zjFU01SLgHOZVkUa/KTkqb28q8rGinuyfvlBNkLLGsRs7khIDE7c&#13;
+ZNFIP3TrKsUEURLQqY6OQlxUXd7cJY6QL/3xtVSSLNgQQh2Mh7n1lUqlIXx2iJpq+bw2Kz6+pDV8&#13;
+bXNXQLr+We1ozFIvTOk/frpCEW6vwMynldZhCQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>CN=Test SMP Signer,O=Test,C=NO</X509SubjectName><X509Certificate>MIIEVDCCAzygAwIBAgIUU49T0rEk2/6Svt/4PDw0Y2yCOxAwDQYJKoZIhvcNAQELBQAwNjELMAkG&#13;
+A1UEBhMCTk8xDTALBgNVBAoMBFRlc3QxGDAWBgNVBAMMD1Rlc3QgU01QIFNpZ25lcjAeFw0yNjEx&#13;
+MzAxOTQ2MzNaFw0zNjExMjcxOTQ2MzNaMDYxCzAJBgNVBAYTAk5PMQ0wCwYDVQQKDARUZXN0MRgw&#13;
+FgYDVQQDDA9UZXN0IFNNUCBTaWduZXIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCl&#13;
+iXzWbHxtgTPNnPPp9OHdi8NLNE4JbWwYdQPu5PYX/QwNGY12MSJ6hGcEC01F07LGcXP2vuw3Mj1e&#13;
+BOBWL5yPT1T1x7JIqMLO6prxk44nOUx7dwGzVWnIRmiFcLYKSklVAJ7IHkLW2CWB5Xrw69Le8nHP&#13;
+/74hIAfQUdSIyia6PJvAmppMTLMpRpwt3pFu+c3bMqtLoI5BjCQjhmzql9qgJ6nlMKeAJq8Yv08c&#13;
+S3rwwgO6MR0VFlXJybXTeByO/PXfwi0Rs+wgUpBP/sfciwcmmXqRVTS59Bj0XCdTvEwuOuhjIY+Y&#13;
+nhtikc3xO5QJMh/yVZGklAlhgCMgZoxrU8/tAgMBAAGjggFYMIIBVDAMBgNVHRMBAf8EAjAAMA4G&#13;
+A1UdDwEB/wQEAwIDqDAWBgNVHSUBAf8EDDAKBggrBgEFBQcDAjAdBgNVHQ4EFgQUuQhIBXFx2h+f&#13;
+I8mT14imUj2b1hUwHwYDVR0jBBgwFoAUuQhIBXFx2h+fI8mT14imUj2b1hUwNgYIKwYBBQUHAQEE&#13;
+KjAoMCYGCCsGAQUFBzABhhpodHRwOi8vb2NzcC5veGFsaXMubmV0d29yazA4BgNVHR8EMTAvMC2g&#13;
+K6AphidodHRwOi8vY3JsLm94YWxpcy5uZXR3b3JrL0xhdGVzdENSTC5jcmwwKwYKYIZIAYb4RQEQ&#13;
+AwQdMBsGDmCGSAGG+EUBEAECAwEBFglQT1AwMDA3MjMwPQYKYIZIAYb4RQEQBQQvMC0CAQAWKGFI&#13;
+UjBjSE02THk5d2Eya3RjbUV1YjNoaGJHbHpMbTVsZEhkdmNtcz0wDQYJKoZIhvcNAQELBQADggEB&#13;
+AHWETEeOvLzCGtn895f0w5KdRmrZcRAg3SSeb7/UT6PtDfHYV3CYHA7f6mTj60gaKVd7Emj3Rc9v&#13;
+XN3jPc8tZYtmiRKbfYnTANFgjVtHq5w5s3ZwRQZygS60zXMXHvpC63WLn0vUJJB0Ijzv/R1rwwLG&#13;
+bIVguOZUBlVA0E9SogdwelYRgqv0SDKHRP78y0+pk796bkwQAR86BObPryNqPkA3YZZneYVSEjsP&#13;
+72CbJq/t7wAs3R/DHWggDYYBZT476zM/pxlXrpn0kdoCeb7gt3Q/0/lJKU7EQPGdq3/UvfTj0x4N&#13;
+EK9OdRInKgwxj8LPyVo5OsRbwCyyQ6/Tx7ueq90=</X509Certificate></X509Data></KeyInfo></Signature></ns3:SignedServiceMetadata>
