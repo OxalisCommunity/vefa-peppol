@@ -28,7 +28,7 @@ import java.util.stream.Stream;
 @Getter
 public enum PeppolIcd implements Icd {
 
-    // The latest code list release v9.7 dated 2026-07-02: https://docs.peppol.eu/edelivery/codelists/v9.7/Peppol%20Code%20Lists%20-%20Participant%20identifier%20schemes%20v9.7.html
+    // The latest code list release v9.8 dated 2026-11-26: https://docs.peppol.eu/edelivery/codelists/v9.8/Peppol%20Code%20Lists%20-%20Participant%20identifier%20schemes%20v9.8.html
     // Original Source : http://iso6523.info/icd_list.pdf
 
     // Internationally approved ICDs
@@ -39,7 +39,7 @@ public enum PeppolIcd implements Icd {
     GLN("GLN", "0088", "GS1 GLN"),
     DK_P("DK:P", "0096", "The Danish Business Authority"),
     IT_FTI("IT:FTI", "0097", "FTI - Ediforum Italia"),
-    NL_KVK("NL:KVK", "0106", "Vereniging van Kamers van Koophandel en Fabrieken in Nederland"),
+    NL_KVK("NL:KVK", "0106", "De Nederlandse Kamer van Koophandel (The Netherlands Chamber of Commerce) (KVK)"),
     EU_NAL("EU:NAL", "0130", "European Commission, Information Directorate, Data Transmission Service"),
     IT_SIA("IT:SIA", "0135", "SIA-Società Interbancaria per l'Automazione S.p.A."),
     IT_SECETI("IT:SECETI", "0142", "Servizi Centralizzati SECETI S.p.A."),
@@ -51,8 +51,6 @@ public enum PeppolIcd implements Icd {
     NL_OINO("NL:OINO", "0190", "Logius"),
     EE_CC("EE:CC", "0191", "Centre of Registers and Information Systems of the Ministry of Justice"),
     NO_ORG("NO:ORG", "0192", "The Brønnøysund Register Centre"),
-    @Deprecated // Deprecated 0193/UBL.BE Party Identifier and marked for removal as of 7.7.2026.
-    UBLBE("UBLBE", "0193", "UBL.BE"),
     SG_UEN("SG:UEN", "0195", "lnfocomm Media Development Authority"),
     IS_KTNR("IS:KTNR", "0196", "Icelandic National Registry"),
     DK_ERST("DK:ERST", "0198", "The Danish Business Authority"),
@@ -121,7 +119,7 @@ public enum PeppolIcd implements Icd {
     ME_VAT("ME:VAT", "9941", "Montenegro VAT number"),
     MK_VAT("MK:VAT", "9942", "Macedonia, the former Yugoslav Republic of VAT number"),
     MT_VAT("MT:VAT", "9943", "Malta VAT number"),
-    NL_VAT("NL:VAT", "9944", "Netherlands VAT number"),
+    NL_VAT("NL:VAT", "9944", "Belastingdienst (Tax Administration)"),
     PL_VAT("PL:VAT", "9945", "Poland VAT number"),
     PT_VAT("PT:VAT", "9946", "Portugal VAT number"),
     RO_VAT("RO:VAT", "9947", "Romania VAT number"),
@@ -134,6 +132,7 @@ public enum PeppolIcd implements Icd {
 
     FR_VAT("FR:VAT", "9957", "French VAT number"),
     US_EIN("US:EIN", "9959", "US Employer ID Number"),
+    TW_UBN("TW:UBN", "9960", "Taiwan Unified Business Number (UBN)"),
     ;
 
     private static final Scheme SCHEME = Scheme.of("iso6523-actorid-upis");
